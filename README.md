@@ -65,9 +65,7 @@ Key challenges included:
 - Action-oriented **Final Action Plan** (HOLD / MONITOR / TRANSFER)
 - Custom tooltip legend for intuitive decision-making
 
-## Dashboard Preview
 
-[View Dashboard Screenshot](screenshots/dashboard_overview.png)
   
 ---
 
@@ -119,8 +117,8 @@ Key challenges included:
 ---
 
 ## 👤 Author
-**Sunny Kumar**  
+**Kripanshu Narayan**  
 Data Analytics & Business Intelligence Enthusiast  
 
-🔗 GitHub: https://github.com/Jakhar05
+🔗 GitHub: https://github.com/kripanshu877
 
